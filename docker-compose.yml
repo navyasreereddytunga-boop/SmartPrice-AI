@@ -1,0 +1,16 @@
+version: "3.8"
+
+services:
+  smartprice:
+    build: .
+    container_name: smartprice_ai
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./exports:/app/exports
+    env_file:
+      - .env
+    restart: unless-stopped
+    environment:
+      - DB_PATH=data/smartprice.db

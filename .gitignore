@@ -1,0 +1,12 @@
+.env
+data/
+exports/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+*.log
+chromedriver
